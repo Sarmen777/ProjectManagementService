@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.IdentityModel.Tokens" Version="8.14.0" />
+		<PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.14.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\..\Shared.Messaging\Shared.Messaging\Shared.Messaging.csproj" />
+		<ProjectReference Include="..\ProjectManagementService.Domain\ProjectManagementService.Domain.csproj" />
+		<ProjectReference Include="..\ProjectManagementService.Infrastructure\ProjectManagementService.Infrastructure.csproj" />
+		<ProjectReference Include="..\ProjectManagementService.Shared\ProjectManagementService.Shared.csproj" />
+	</ItemGroup>
+
+</Project>

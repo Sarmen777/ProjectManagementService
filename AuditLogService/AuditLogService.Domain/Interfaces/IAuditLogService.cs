@@ -1,0 +1,14 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace AuditLogService.Domain.Interfaces
+{
+    public interface IAuditLogService
+    {
+        Task AddAsync(AuditLog log);
+        Task<IEnumerable<AuditLog>> GetAllAsync();
+    }
+}

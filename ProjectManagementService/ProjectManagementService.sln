@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjectManagementService", "ProjectManagementService\ProjectManagementService.csproj", "{77870F64-AD84-48BC-B518-4D11304807F8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjectManagementService.Domain", "ProjectManagementService.Domain\ProjectManagementService.Domain.csproj", "{76A05350-6CD5-4311-9A8B-CE6BC5F8F45E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjectManagementService.Infrastructure", "ProjectManagementService.Infrastructure\ProjectManagementService.Infrastructure.csproj", "{328F8E60-5B21-49D4-84F8-D1E5E3F5CC09}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjectManagementService.Service", "ProjectManagementService.Service\ProjectManagementService.Service.csproj", "{AA00F599-F286-4E06-A664-DB0C79553249}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjectManagementService.Shared", "ProjectManagementService.Shared\ProjectManagementService.Shared.csproj", "{50987F24-64F8-40D6-9FB6-C3E45734B878}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shared.Messaging", "..\Shared.Messaging\Shared.Messaging\Shared.Messaging.csproj", "{94A7A1FA-9E48-7B91-9CF1-E24CE6CC5363}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{77870F64-AD84-48BC-B518-4D11304807F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77870F64-AD84-48BC-B518-4D11304807F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77870F64-AD84-48BC-B518-4D11304807F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77870F64-AD84-48BC-B518-4D11304807F8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{76A05350-6CD5-4311-9A8B-CE6BC5F8F45E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76A05350-6CD5-4311-9A8B-CE6BC5F8F45E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76A05350-6CD5-4311-9A8B-CE6BC5F8F45E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76A05350-6CD5-4311-9A8B-CE6BC5F8F45E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{328F8E60-5B21-49D4-84F8-D1E5E3F5CC09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{328F8E60-5B21-49D4-84F8-D1E5E3F5CC09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{328F8E60-5B21-49D4-84F8-D1E5E3F5CC09}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{328F8E60-5B21-49D4-84F8-D1E5E3F5CC09}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA00F599-F286-4E06-A664-DB0C79553249}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA00F599-F286-4E06-A664-DB0C79553249}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA00F599-F286-4E06-A664-DB0C79553249}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA00F599-F286-4E06-A664-DB0C79553249}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50987F24-64F8-40D6-9FB6-C3E45734B878}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50987F24-64F8-40D6-9FB6-C3E45734B878}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50987F24-64F8-40D6-9FB6-C3E45734B878}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50987F24-64F8-40D6-9FB6-C3E45734B878}.Release|Any CPU.Build.0 = Release|Any CPU
+		{94A7A1FA-9E48-7B91-9CF1-E24CE6CC5363}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94A7A1FA-9E48-7B91-9CF1-E24CE6CC5363}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94A7A1FA-9E48-7B91-9CF1-E24CE6CC5363}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94A7A1FA-9E48-7B91-9CF1-E24CE6CC5363}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {25C6E9D0-1A8A-458C-A252-2C8EC7E92848}
+	EndGlobalSection
+EndGlobal
